@@ -1,0 +1,13 @@
+@CalcusX.API_HostAddress = http://localhost:5119
+
+###
+POST {{CalcusX.API_HostAddress}}/api/calculator/calculate
+content-Type: application/json{
+"expression":"2+3*4"
+}
+
+###
+POST {{CalcusX.API_HostAddress}}/api/calculator/calculate
+content-Type: application/json{
+"expression":"100/4+5"
+}

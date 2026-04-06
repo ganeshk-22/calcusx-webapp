@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "6I7BVBMlSFOb81WrAkCPlLE6ELjc14yXUP4d7fRWoZM=",
+  "Source": "CalcusX.API",
+  "BasePath": "_content/CalcusX.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
