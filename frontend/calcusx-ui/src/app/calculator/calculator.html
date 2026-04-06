@@ -1,0 +1,20 @@
+<div class="header">
+  <h1>CalcusX</h1>
+</div>
+<div class="calculator">
+  <div class="display">
+    <div class="expression">{{ expression || '0' }}</div>
+    <div class="result" *ngIf="result">{{ result }}</div>
+  </div>
+
+  <div class="actions">
+    <button (click)="clear()">C</button>
+    <button (click)="backspace()">⌫</button>
+  </div>
+
+  <div class="buttons">
+    <button *ngFor="let btn of buttons" (click)="onClick(btn)">
+      {{ btn }}
+    </button>
+  </div>
+</div>

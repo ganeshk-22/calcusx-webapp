@@ -1,0 +1,27 @@
+
+body {
+  margin: 0;
+  height: 80vh;
+  font-family: 'Segoe UI', sans-serif;
+
+  /* DEEP GRADIENT */
+  background: radial-gradient(circle at top, #1a1a40, #0f0c29 70%);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* glowing background effect */
+body::before {
+  content: '';
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, #6c63ff, transparent 70%);
+  filter: blur(120px);
+  top: 20%;
+  left: 30%;
+  z-index: -1;
+}
