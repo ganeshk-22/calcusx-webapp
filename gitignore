@@ -1,0 +1,11 @@
+# Angular
+frontend/node_modules
+frontend/.angular
+frontend/dist
+
+# .NET
+backend/bin
+backend/obj
+
+# general
+.env
